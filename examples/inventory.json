@@ -1,0 +1,13 @@
+{
+  "groups": [
+    "review",
+    "index"
+  ],
+  "replay_share": 1,
+  "normal_share": 1,
+  "history_seconds": 18,
+  "producers": {
+    "X": "north",
+    "Y": "west"
+  }
+}

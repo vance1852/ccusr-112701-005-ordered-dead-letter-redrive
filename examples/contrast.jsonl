@@ -1,0 +1,6 @@
+{"at": 1, "kind": "publish", "key": "X", "sequence": 1, "event_id": "g1", "body": "旧正文"}
+{"at": 2, "kind": "terminal", "group": "review", "event_id": "g1", "attempt": "r1", "state": "void"}
+{"at": 3, "kind": "replace", "producer": "west", "key": "X", "from_seq": 1, "event_id": "g2"}
+{"at": 25, "kind": "resume", "group": "review", "key": "X", "after": 0}
+{"at": 25, "kind": "publish", "key": "Y", "sequence": 1, "event_id": "y25", "body": "近期事件"}
+{"at": 26, "kind": "resume", "group": "review", "key": "Y", "after": 0}

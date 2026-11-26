@@ -1,0 +1,12 @@
+{"at": 1, "kind": "publish", "key": "X", "sequence": 1, "event_id": "x1", "body": "待复核"}
+{"at": 2, "kind": "publish", "key": "X", "sequence": 2, "event_id": "x2", "body": "解除"}
+{"at": 3, "kind": "terminal", "group": "review", "event_id": "x1", "attempt": "t1", "state": "unknown"}
+{"at": 4, "kind": "terminal", "group": "index", "event_id": "x1", "attempt": "t2", "state": "applied"}
+{"at": 5, "kind": "publish", "key": "Y", "sequence": 1, "event_id": "y1", "body": "独立正文"}
+{"at": 6, "kind": "redrive", "group": "review", "event_id": "x1", "actor": "a", "attempt": "t3"}
+{"at": 6, "kind": "redrive", "group": "review", "event_id": "x1", "actor": "b", "attempt": "t4"}
+{"at": 7, "kind": "cancel", "attempt": "t3"}
+{"at": 8, "kind": "terminal", "group": "review", "event_id": "x1", "attempt": "t1", "state": "applied"}
+{"at": 9, "kind": "replace", "producer": "north", "key": "X", "from_seq": 1, "event_id": "x1-replace"}
+{"at": 10, "kind": "restart"}
+{"at": 11, "kind": "consume", "group": "review", "key": "X"}
